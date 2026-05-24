@@ -11,3 +11,9 @@ e-commerce and logistics.
 **Stack:** Playwright · TypeScript · Selenium · Java · REST Assured · Jenkins · GitHub Actions
 
 **Reach me:** [LinkedIn](https://linkedin.com/in/muhammadjonsanaev)
+
+Dev.to [(https://dev.to/muhammadjon_sanaev)](https://dev.to/muhammadjon_sanaev)
+Medium.com [(https://medium.com/@muhammad.sanaev.qa)](https://medium.com/@muhammad.sanaev.qa)
+
+
+
