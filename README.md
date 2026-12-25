@@ -1,7 +1,8 @@
 ### Muhammad Sanaev — QA Automation Engineer
 
-Based in San Francisco. 5+ years building test automation across 
-e-commerce and logistics.
+QA automation engineer in the San Francisco Bay Area. I build AI voice agents and test them, so they don't promise things they can't do.
+
+Now building [ForeBug](https://forebug.com), which checks whether AI phone agents kept their promises.
 
 **Currently shipping:**
 - [ai-agent-eval-demo](https://github.com/sputerx95/ai-agent-eval-demo) — tests a customer-facing AI chatbot: scripted conversations, a Claude judge that grades every reply against the business's rules, and a scored report (the judge matched the answer key on 10 of 10 tests)
